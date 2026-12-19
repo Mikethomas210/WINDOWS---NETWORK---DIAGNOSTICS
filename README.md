@@ -1,4 +1,4 @@
-# WINDOWS---NETWORK---DIAGNOSTICS
+# WINDOWS-NETWORK-ANALYSIS
 Windows Network Connection Analysis Using CMD (ipconfig and netstat)
 
 Overview
